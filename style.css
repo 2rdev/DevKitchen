@@ -22,3 +22,5 @@ body:has(.site-footer){min-height:100vh;display:flex;flex-direction:column}body:
 .profile-preview{width:96px;height:96px;border-radius:50%;object-fit:cover;justify-self:center}#personal form input[readonly]{opacity:.75}#personal form input{width:100%}
 
 .review-panel{margin-top:24px}.review-stars{color:#b87916;letter-spacing:2px}.review-stars button{background:transparent;color:inherit;border:0;font-size:28px;padding:4px}.review-item{display:grid;gap:6px;border-top:1px solid var(--line);padding:14px 0}.review-item p{white-space:pre-wrap;overflow-wrap:anywhere}.review-panel [hidden]{display:none!important}
+
+#editor .review-item{margin:12px 0}#editor .review-item button{justify-self:start}
