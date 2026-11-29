@@ -28,3 +28,5 @@ body:has(.site-footer){min-height:100vh;display:flex;flex-direction:column}body:
 body:has(#account-actions)>header a[href$='admin.html']{display:none!important}
 
 .collection-check{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:8px}.collection-check input{width:auto;margin:0}#personal-body>button{margin:4px 0}
+
+.admin-row-actions,.category-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-left:auto;flex-shrink:0}.admin-icon-action{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:8px;margin:0}.admin-icon-action svg{width:20px;height:20px}.admin-icon-action.admin-delete{color:#fff;background:#a83232}.admin-family-heading{display:flex;align-items:center;gap:12px}.admin-family-heading h3{margin:0}#editor fieldset:has(> .admin-row-actions){display:flex;flex-wrap:wrap;align-items:center;gap:12px}#editor fieldset[hidden]{display:none!important}
