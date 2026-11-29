@@ -24,3 +24,5 @@ body:has(.site-footer){min-height:100vh;display:flex;flex-direction:column}body:
 .review-panel{margin-top:24px}.review-stars{color:#b87916;letter-spacing:2px}.review-stars button{background:transparent;color:inherit;border:0;font-size:28px;padding:4px}.review-item{display:grid;gap:6px;border-top:1px solid var(--line);padding:14px 0}.review-item p{white-space:pre-wrap;overflow-wrap:anywhere}.review-panel [hidden]{display:none!important}
 
 #editor .review-item{margin:12px 0}#editor .review-item button{justify-self:start}
+
+body:has(#account-actions)>header a[href$='admin.html']{display:none!important}
