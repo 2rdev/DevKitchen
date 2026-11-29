@@ -26,3 +26,5 @@ body:has(.site-footer){min-height:100vh;display:flex;flex-direction:column}body:
 #editor .review-item{margin:12px 0}#editor .review-item button{justify-self:start}
 
 body:has(#account-actions)>header a[href$='admin.html']{display:none!important}
+
+.collection-check{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:8px}.collection-check input{width:auto;margin:0}#personal-body>button{margin:4px 0}
