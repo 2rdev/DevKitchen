@@ -46,3 +46,5 @@ body:has(#account-actions)>header a[href$='admin.html']{display:none!important}
 .recipe-alias-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.recipe-alias-tag{display:inline-block;font-size:.78rem;line-height:1.35;padding:4px 9px;border:1px solid currentColor;border-radius:12px;background:rgba(184,125,65,.13);overflow-wrap:anywhere;max-width:100%;box-sizing:border-box}
 
 .recipe-detail-aliases{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 16px}.recipe-detail-aliases>span{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:4px 10px;font-size:.85rem;line-height:1.4;background:transparent}
+
+.menu-section{border:1px solid currentColor;border-radius:12px;padding:14px;margin:14px 0;min-height:90px}.menu-toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}.menu-toolbar h3{margin:0}.menu-recipe{cursor:grab;margin:8px 0}.menu-drop{outline:3px dashed #c58a53;outline-offset:-4px}.menu-recipe select{max-width:100%;margin:6px}
